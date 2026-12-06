@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Norberto Ferreira · Full Stack · AWS Serverless · Saúde Digital"/>
+<img src="./banner-constelacao.svg" width="100%" alt="Norberto Ferreira · Full Stack · AWS Serverless · Saúde Digital"/>
 
 <div align="center">
 
