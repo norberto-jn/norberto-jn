@@ -1,12 +1,58 @@
-<a href="https://www.norberto-jn.com/"><img src="./painel.png" width="100%" alt="Norberto-JN · Desenvolvedor Full Stack"/></a>
+<h1 align="center">&lt;/&gt; Norberto-JN</h1>
+<h3 align="center">Desenvolvedor Full Stack</h3>
+<p align="center"><i>Transformando ideias em soluções digitais 🚀</i></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 👤 Sobre mim
+
+Olá! Eu sou o Norberto, desenvolvedor apaixonado por tecnologia, inovação e soluções que fazem a diferença. 🚀
+
+Trabalho com desenvolvimento de software, foco em aplicações web, sistemas escaláveis e boas práticas de código.
+
+Sempre aprendendo, sempre construindo! 💡
+
+[LinkedIn](https://www.linkedin.com/in/norberto-jn/) | [GitHub](https://github.com/norberto-jn) | [E-mail](mailto:norbertojunio@outlook.com) | [Portfólio](https://www.norberto-jn.com/)
+
+</td>
+<td width="50%" valign="top">
+
+### &gt;_ Tecnologias que uso
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/norberto-jn/">LinkedIn</a> ·
-  <a href="https://github.com/norberto-jn">GitHub</a> ·
-  <a href="mailto:norbertojunio@outlook.com">E-mail</a> ·
-  <a href="https://www.norberto-jn.com/">Portfólio</a> ·
-  <a href="https://www.norberto-jn.com/moreaboutme">Feedbacks de colegas</a>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,php,mysql,docker&perline=5" width="300" alt="React, Next.js, TypeScript, JavaScript, Node.js, Python, Java, PHP, MySQL, Docker"/>
 </p>
+
+<p align="center"><sub>React · Next.js · TypeScript · JavaScript · Node.js<br/>Python · Java · PHP · MySQL · Docker</sub></p>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 📊 Destaques
+
+| 💼 **4+** | ❤️ **20+** | ⚡ **40+** |
+|:---:|:---:|:---:|
+| Anos na área | Integrações em saúde | Serviços Lambda |
+
+</td>
+<td valign="top">
+
+### 🤝 Vamos conversar?
+
+**Fique à vontade para me chamar!**
+Estou sempre aberto a novos projetos, ideias e conexões. ☕
+
+📨 **[Entre em contato](mailto:norbertojunio@outlook.com)**
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Código • Inovação • Resultados</sub></p>
 
 <details>
 <summary><b>Mais sobre mim</b></summary>
