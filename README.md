@@ -1,18 +1,15 @@
-<img src="./banner-constelacao.svg" width="100%" alt="Norberto Ferreira · Full Stack · AWS Serverless · Saúde Digital"/>
+<a href="https://www.norberto-jn.com/"><img src="./painel.png" width="100%" alt="Norberto-JN · Desenvolvedor Full Stack"/></a>
 
-<div align="center">
-
-Gosto de trabalhar onde **performance, custo e confiabilidade** fazem diferença real para o negócio, em software que não pode parar.
-
-<p>
-  <a href="https://www.norberto-jn.com/"><img src="https://img.shields.io/badge/norberto--jn.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"/></a>
-  <a href="https://www.linkedin.com/in/norberto-jn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.norberto-jn.com/moreaboutme"><img src="https://img.shields.io/badge/Feedbacks_de_colegas-4CAF50?style=for-the-badge&logo=handshake&logoColor=white" alt="Feedbacks"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/norberto-jn/">LinkedIn</a> ·
+  <a href="https://github.com/norberto-jn">GitHub</a> ·
+  <a href="mailto:norbertojunio@outlook.com">E-mail</a> ·
+  <a href="https://www.norberto-jn.com/">Portfólio</a> ·
+  <a href="https://www.norberto-jn.com/moreaboutme">Feedbacks de colegas</a>
 </p>
 
-</div>
-
----
+<details>
+<summary><b>Mais sobre mim</b></summary>
 
 ## 🚀 O que faço hoje
 
@@ -79,3 +76,5 @@ Na **VX Medical Innovation** desenvolvi e sustentei um sistema de telerradiologi
 ---
 
 📍 Belo Horizonte, MG, Brasil · Aberto a conversas sobre performance em nuvem, Serverless e software para saúde.
+
+</details>
