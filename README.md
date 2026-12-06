@@ -1,8 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:36BCF7&height=200&section=header&text=Norberto%20Ferreira&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20Full%20Stack&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Norberto Ferreira"/>
+<img src="./banner.svg" width="100%" alt="Norberto Ferreira · Full Stack · AWS Serverless · Saúde Digital"/>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Node.js+%E2%80%A2+TypeScript+%E2%80%A2+React;AWS+Serverless+%E2%80%A2+Lambda+%E2%80%A2+DynamoDB;Performance+e+redu%C3%A7%C3%A3o+de+custos+em+nuvem;Sa%C3%BAde+Digital+%E2%80%A2+DICOM+%E2%80%A2+PACS+%E2%80%A2+HL7%2FFHIR;Software+que+n%C3%A3o+pode+parar" alt="Node.js, TypeScript, React, AWS Serverless, Saúde Digital"/>
 
 Gosto de trabalhar onde **performance, custo e confiabilidade** fazem diferença real para o negócio, em software que não pode parar.
 
@@ -81,5 +79,3 @@ Na **VX Medical Innovation** desenvolvi e sustentei um sistema de telerradiologi
 ---
 
 📍 Belo Horizonte, MG, Brasil · Aberto a conversas sobre performance em nuvem, Serverless e software para saúde.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0A66C2&height=120&section=footer" width="100%" alt=""/>

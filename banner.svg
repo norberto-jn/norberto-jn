@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <rect width="1200" height="260" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#30363d"/>
+  <text x="600" y="112" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="14">NORBERTO FERREIRA</text>
+  <line x1="540" y1="146" x2="660" y2="146" stroke="#58a6ff" stroke-width="2"/>
+  <text x="600" y="192" text-anchor="middle" fill="#8b949e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4">FULL STACK  ·  AWS SERVERLESS  ·  SAÚDE DIGITAL</text>
+</svg>
