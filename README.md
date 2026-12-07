@@ -53,7 +53,7 @@ Estou sempre aberto a novos projetos, ideias e conexões. ☕
 <h3 align="center">📈 Contribuições nos últimos 12 meses</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/output/snake.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições"/>
+  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/output/snake.svg?v=2" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições"/>
 </p>
 
 <p align="center"><sub>Código • Inovação • Resultados</sub></p>
