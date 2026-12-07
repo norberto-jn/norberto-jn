@@ -22,15 +22,11 @@ Sempre aprendendo, sempre construindo! 💡
 ### &gt;_ Tecnologias que uso
 
 <p>
-  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/dca8d1d7b8de897f5e80c869a5a678dc5605ba00/icones-tecnologias.svg" width="616" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Java, Node.js, NestJS, .NET, Flutter, npm, PostgreSQL, DynamoDB, Redis, AWS, Docker, Terraform, Git, GitHub, Ubuntu"/>
+  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/4bd03f696b3c5e31f62fc7a3009580a276563215/icones-tecnologias.svg" width="784" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Java, Node.js, NestJS, .NET, Flutter, npm, PostgreSQL, DynamoDB, Redis, ClickHouse, JSON, AWS, AWS Lambda, Amazon SQS, Docker, Terraform, Nx, Git, GitHub, Ubuntu, Datadog, Claude Code"/>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square" alt="AWS Lambda"/>
-  <img src="https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=flat-square" alt="Amazon SQS"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/>
-  <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON"/>
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
   <img src="https://img.shields.io/badge/Typesense-D0006F?style=flat-square" alt="Typesense"/>
   <img src="https://img.shields.io/badge/DICOM-0078D4?style=flat-square" alt="DICOM"/>
   <img src="https://img.shields.io/badge/DIMSE-0078D4?style=flat-square" alt="DIMSE"/>
@@ -40,10 +36,7 @@ Sempre aprendendo, sempre construindo! 💡
   <img src="https://img.shields.io/badge/Orthanc-0078D4?style=flat-square" alt="Orthanc"/>
   <img src="https://img.shields.io/badge/OHIF-0078D4?style=flat-square" alt="OHIF"/>
   <img src="https://img.shields.io/badge/Weasis-0078D4?style=flat-square" alt="Weasis"/>
-  <img src="https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white" alt="Nx"/>
-  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog"/>
   <img src="https://img.shields.io/badge/Axiom-6E56CF?style=flat-square" alt="Axiom"/>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
 
 </td>
