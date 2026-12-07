@@ -21,7 +21,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?palette=github-dark&color_snake=#1ab8ff&color_dots=#1c2738,#06325e,#0a5fa8,#128be0,#1ab8ff&color_dot_border=#2a3a52&color_background=#020b17
-      - run: python3 .github/scripts/complete_week.py dist/snake.svg
+      - run: sudo chown -R "$USER" dist && python3 .github/scripts/complete_week.py dist/snake.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
