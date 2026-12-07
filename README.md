@@ -21,11 +21,11 @@ Sempre aprendendo, sempre construindo! 💡
 
 ### &gt;_ Tecnologias que uso
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,php,mysql,docker&perline=10" width="560" alt="React, Next.js, TypeScript, JavaScript, Node.js, Python, Java, PHP, MySQL, Docker"/>
 </p>
 
-<p align="center"><sub>React · Next.js · TypeScript · JavaScript · Node.js · Python · Java · PHP · MySQL · Docker</sub></p>
+<p><sub>React · Next.js · TypeScript · JavaScript · Node.js · Python · Java · PHP · MySQL · Docker</sub></p>
 
 </td>
 </tr>
