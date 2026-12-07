@@ -22,10 +22,17 @@ Sempre aprendendo, sempre construindo! 💡
 ### &gt;_ Tecnologias que uso
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,php,mysql,docker&perline=10" width="560" alt="React, Next.js, TypeScript, JavaScript, Node.js, Python, Java, PHP, MySQL, Docker"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,php,nodejs,nestjs,npm,postgres,redis,aws,git,github,ubuntu&perline=15" width="720" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Node.js, NestJS, npm, PostgreSQL, Redis, AWS, Git, GitHub, Ubuntu"/>
 </p>
 
-<p><sub>React · Next.js · TypeScript · JavaScript · Node.js · Python · Java · PHP · MySQL · Docker</sub></p>
+<p><sub>TypeScript · JavaScript · React · HTML · CSS · PHP · Node.js · NestJS · npm · PostgreSQL · Redis · AWS · Git · GitHub · Ubuntu</sub></p>
+
+<p>
+  <b>☁️ AWS:</b> Lambda · DynamoDB · SQS<br/>
+  <b>🔎 Dados e busca:</b> SQL · JSON · Typesense<br/>
+  <b>🩻 Saúde digital:</b> DICOM · DIMSE · PACS · Orthanc · Weasis<br/>
+  <b>🛠️ Ferramentas:</b> Axiom · Claude Code
+</p>
 
 </td>
 </tr>
