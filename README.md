@@ -22,16 +22,16 @@ Sempre aprendendo, sempre construindo! 💡
 ### &gt;_ Tecnologias que uso
 
 <p>
-  <img src="./tecnologias.svg?v=2" width="768" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Java, Node.js, NestJS, npm, PostgreSQL, Redis, AWS, Git, GitHub, Ubuntu"/>
+  <img src="./tecnologias.svg?v=3" width="560" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Java, Node.js, NestJS, .NET, Flutter, npm, PostgreSQL, Redis, AWS, Docker, Terraform, Git, GitHub, Ubuntu"/>
 </p>
 
-<p><sub>TypeScript · JavaScript · React · HTML · CSS · PHP · Java · Node.js · NestJS · npm · PostgreSQL · Redis · AWS · Git · GitHub · Ubuntu</sub></p>
+<p><sub>TypeScript · JavaScript · React · HTML · CSS · PHP · Java · Node.js · NestJS · .NET · Flutter · npm · PostgreSQL · Redis · AWS · Docker · Terraform · Git · GitHub · Ubuntu</sub></p>
 
 <p>
   <b>☁️ AWS:</b> Lambda · DynamoDB · SQS<br/>
-  <b>🔎 Dados e busca:</b> SQL · JSON · Typesense<br/>
-  <b>🩻 Saúde digital:</b> DICOM · DIMSE · PACS · Orthanc · Weasis<br/>
-  <b>🛠️ Ferramentas:</b> Axiom · Claude Code
+  <b>🔎 Dados e busca:</b> SQL · JSON · ClickHouse · Typesense<br/>
+  <b>🩻 Saúde digital:</b> DICOM · DIMSE · PACS · HL7 · FHIR · Orthanc · OHIF · Weasis<br/>
+  <b>🛠️ Ferramentas:</b> Nx · Datadog · Axiom · Claude Code
 </p>
 
 </td>
