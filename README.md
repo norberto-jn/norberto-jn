@@ -1,6 +1,4 @@
-<h1 align="center">&lt;/&gt; Norberto-JN</h1>
-<h3 align="center">Desenvolvedor Full Stack</h3>
-<p align="center"><i>Transformando ideias em soluções digitais 🚀</i></p>
+<img src="./banner.svg" width="100%" alt="Norberto-JN · Desenvolvedor Full Stack · Transformando ideias em soluções digitais"/>
 
 <table>
 <tr>
@@ -51,6 +49,12 @@ Estou sempre aberto a novos projetos, ideias e conexões. ☕
 </td>
 </tr>
 </table>
+
+<h3 align="center">📈 Contribuições nos últimos 12 meses</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/output/snake.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições"/>
+</p>
 
 <p align="center"><sub>Código • Inovação • Resultados</sub></p>
 
