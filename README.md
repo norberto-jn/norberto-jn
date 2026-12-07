@@ -22,7 +22,7 @@ Sempre aprendendo, sempre construindo! 💡
 ### &gt;_ Tecnologias que uso
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,php,nodejs,nestjs,npm,postgres,redis,aws,git,github,ubuntu&perline=15" width="720" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Node.js, NestJS, npm, PostgreSQL, Redis, AWS, Git, GitHub, Ubuntu"/>
+  <img src="./tecnologias.svg" width="720" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Node.js, NestJS, npm, PostgreSQL, Redis, AWS, Git, GitHub, Ubuntu"/>
 </p>
 
 <p><sub>TypeScript · JavaScript · React · HTML · CSS · PHP · Node.js · NestJS · npm · PostgreSQL · Redis · AWS · Git · GitHub · Ubuntu</sub></p>
