@@ -53,7 +53,7 @@ Sempre aprendendo, sempre construindo! 💡
 **Fique à vontade para me chamar!**
 Estou sempre aberto a novos projetos, ideias e conexões. ☕
 
-📨 **[Entre em contato](mailto:norbertojunio@outlook.com)**
+📨 **[Entre em contato](https://www.linkedin.com/in/norberto-jn/)**
 
 </td>
 </tr>
