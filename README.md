@@ -22,7 +22,7 @@ Sempre aprendendo, sempre construindo! 💡
 ### &gt;_ Tecnologias que uso
 
 <p>
-  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/master/icones-tecnologias.svg" width="616" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Java, Node.js, NestJS, .NET, Flutter, npm, PostgreSQL, DynamoDB, Redis, AWS, Docker, Terraform, Git, GitHub, Ubuntu"/>
+  <img src="https://raw.githubusercontent.com/norberto-jn/norberto-jn/master/icones-tecnologias.svg?v=2" width="616" alt="TypeScript, JavaScript, React, HTML, CSS, PHP, Java, Node.js, NestJS, .NET, Flutter, npm, PostgreSQL, DynamoDB, Redis, AWS, Docker, Terraform, Git, GitHub, Ubuntu"/>
 </p>
 
 <p>
