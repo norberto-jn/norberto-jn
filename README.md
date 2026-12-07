@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 👤 Sobre mim
 
@@ -15,20 +15,22 @@ Sempre aprendendo, sempre construindo! 💡
 [LinkedIn](https://www.linkedin.com/in/norberto-jn/) | [GitHub](https://github.com/norberto-jn) | [E-mail](mailto:norbertojunio@outlook.com) | [Portfólio](https://www.norberto-jn.com/)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### &gt;_ Tecnologias que uso
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,php,mysql,docker&perline=5" width="300" alt="React, Next.js, TypeScript, JavaScript, Node.js, Python, Java, PHP, MySQL, Docker"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,php,mysql,docker&perline=10" width="560" alt="React, Next.js, TypeScript, JavaScript, Node.js, Python, Java, PHP, MySQL, Docker"/>
 </p>
 
-<p align="center"><sub>React · Next.js · TypeScript · JavaScript · Node.js<br/>Python · Java · PHP · MySQL · Docker</sub></p>
+<p align="center"><sub>React · Next.js · TypeScript · JavaScript · Node.js · Python · Java · PHP · MySQL · Docker</sub></p>
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 📊 Destaques
 
@@ -37,7 +39,7 @@ Sempre aprendendo, sempre construindo! 💡
 | Anos na área | Integrações em saúde | Serviços Lambda |
 
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🤝 Vamos conversar?
 
